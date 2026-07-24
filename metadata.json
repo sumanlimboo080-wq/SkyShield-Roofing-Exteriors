@@ -1,0 +1,6 @@
+{
+  "name": "SkyShield Roofing & Exteriors",
+  "description": "Premium, award-winning roofing and exterior solutions in Dallas, Texas. Lifetime protection, quality craftsmanship, and instant free estimates.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
